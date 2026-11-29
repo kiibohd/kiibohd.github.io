@@ -22,7 +22,7 @@ First off, introductions of the team are in order.
 
 Before turning this into a biography, let’s just say HaaTa has too many projects :laughing:.
 He works on a bit of everything at Input Club.
-Inventor of KLL, main firmware engineer for Input Club, [keyboard collector][flickr-haata], measurer of [force curves][plotly-haata], [Hako][hako-true]/[Halo][halo-true] switch inventor and designer of keyboards at Input Club.
+Inventor of KLL, main firmware engineer for Input Club, [keyboard collector][flickr-haata], measurer of [force curves][force-curves], [Hako][hako-true]/[Halo][halo-true] switch inventor and designer of keyboards at Input Club.
 He’s been in the keyboard community since 2009 and is always excited to talk about keyboards.
 
 
@@ -260,7 +260,7 @@ Written mainly in [C][c-prog] and [TCL][tcl].
 
 While not particularly useful for most of you, this repo contains the firmware source as well as algorithms used for :ram: [HaaTa’s force gauge][problem-with-mechanical-switch-reviews].
 
-It also contains the code which publishes the graph data onto [Plotly][plotly-haata].
+It also contains the code which publishes the graph data onto Plotly.
 
 Written mainly in [C][c-prog] (firmware) and [Python][python] (algorithms and web interaction).
 
@@ -613,7 +613,7 @@ We're going to try and put out at least one update ever 1-2 months (though maybe
 [mchck]: https://mchck.org/
 [microcontroller]: https://en.wikipedia.org/wiki/Microcontroller
 [php]: http://www.php.net/
-[plotly-haata]: https://plot.ly/~haata
+[force-curves]: https://kiibohd.github.io/force-curves/
 [polling-rate]: https://blog.codinghorror.com/mouse-dpi-and-usb-polling-rate/
 [python]: https://www.python.org/
 [qmk-contributors]: https://github.com/qmk/qmk_firmware/graphs/contributors
